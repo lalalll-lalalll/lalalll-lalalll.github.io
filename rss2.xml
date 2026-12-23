@@ -15,8 +15,31 @@
     <atom:link href="https://lalalll-lalalll.github.io/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>由Hexo搭建</description>
-    <pubDate>Thu, 01 Oct 2026 13:36:02 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:18:12 GMT</pubDate>
     <generator>http://hexo.io/</generator>
+    
+    <item>
+      <title>Galgame漫谈|《Raging Loop(人狼村之谜)》</title>
+      <link>https://lalalll-lalalll.github.io/ACGN/Raging%20Loop/</link>
+      <guid>https://lalalll-lalalll.github.io/ACGN/Raging%20Loop/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:50:26 GMT</pubDate>
+      
+      <description>Galgame《Raging Loop(人狼村之谜)》游玩感想</description>
+      
+      
+      
+      
+      <category domain="https://lalalll-lalalll.github.io/categories/ACGN/">ACGN</category>
+      
+      
+      <category domain="https://lalalll-lalalll.github.io/tags/Galgame/">Galgame</category>
+      
+      <category domain="https://lalalll-lalalll.github.io/tags/%E6%BC%AB%E8%B0%88/">漫谈</category>
+      
+      
+      <comments>https://lalalll-lalalll.github.io/ACGN/Raging%20Loop/#disqus_thread</comments>
+      
+    </item>
     
     <item>
       <title>日志|26年8月</title>
